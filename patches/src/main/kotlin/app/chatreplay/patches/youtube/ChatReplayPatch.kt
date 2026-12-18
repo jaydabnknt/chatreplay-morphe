@@ -15,10 +15,10 @@ private val COMPATIBILITY_YOUTUBE = Compatibility(
     apkFileType = ApkFileType.APK_REQUIRED,
     appIconColor = 0xFF0033,
     targets = listOf(
-        // Only the (not obfuscated) MainActivity is hooked, so any version the
-        // official Morphe YouTube patches support should work.
-        AppTarget(version = null, isExperimental = true),
-        AppTarget(version = "21.49.128", minSdk = 29),
+        // No version: Manager treats the patch as compatible with every YouTube version.
+        // Only the (not obfuscated) MainActivity is hooked, so it does not depend on the version.
+        // Do not add specific versions here, Manager would then allow only those.
+        AppTarget(version = null),
     ),
 )
 
