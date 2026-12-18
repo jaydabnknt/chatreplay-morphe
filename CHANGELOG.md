@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/jaydabnknt/chatreplay-morphe/compare/v1.0.0...v1.0.1) (2026-12-18)
+
+### 🐛 Bug Fixes
+
+* Allow every YouTube version ([568032d](https://github.com/jaydabnknt/chatreplay-morphe/commit/568032db4b5305fcbf34c047c197fb073209fa67))
+
 ## 1.0.0 (2026-12-18)
 
 ### ✨ New Features
